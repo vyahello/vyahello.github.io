@@ -2,39 +2,41 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Portfolio of Volodymyr Yahello — Python SDET &amp; Automation Engineer (7 yrs) turned Cybersecurity Engineer (2 yrs). Specialising in test automation, ethical hacking, and penetration testing." />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <!-- Everything this page loads is first-party. The one inline script is allowed by its hash. -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo='; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+    <title>Volodymyr Yahello | Python SDET &amp; Cybersecurity Engineer</title>
+    <meta name="description" content="Volodymyr Yahello: Python SDET and automation engineer for seven years, cybersecurity engineer for the last two. Builder of CyberAlertX, a bilingual cyber threat briefing, two iPhone apps and open-source Python testing tools." />
     <meta name="author" content="Volodymyr Yahello" />
-    <meta name="theme-color" content="#020c02" />
+    <meta name="theme-color" content="#0b0d0b" />
+    <meta name="color-scheme" content="dark" />
     <link rel="canonical" href="https://vyahello.pro/" />
 
     <!-- Social sharing cards -->
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content="profile" />
     <meta property="og:url" content="https://vyahello.pro/" />
     <meta property="og:site_name" content="vyahello.pro" />
-    <meta property="og:title" content="Volodymyr Yahello | Python SDET &amp; Cybersecurity" />
-    <meta property="og:description" content="Python SDET &amp; Automation Engineer turned Cybersecurity Engineer — test automation ecosystems, ethical hacking, and penetration testing." />
-    <meta property="og:image" content="https://vyahello.pro/assets/img/og.jpg" />
+    <meta property="og:title" content="Volodymyr Yahello | Python SDET &amp; Cybersecurity Engineer" />
+    <meta property="og:description" content="Seven years as a Python SDET, two as a cybersecurity engineer. Builder of CyberAlertX, two iPhone apps and open-source Python testing tools." />
+    <meta property="og:image" content="https://vyahello.pro/assets/img/og.jpg?v=20261210" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Volodymyr Yahello — Python SDET &amp; Automation Engineer, Cybersecurity" />
+    <meta property="og:image:alt" content="Volodymyr Yahello, Python SDET and cybersecurity engineer" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:creator" content="@vyahello" />
 
     <!-- Icons -->
     <link rel="icon" type="image/svg+xml" href="./assets/img/favicon.svg" />
-    <link rel="shortcut icon" href="./assets/img/favicon.ico" />
+    <link rel="icon" href="./assets/img/favicon.ico" sizes="any" />
     <link rel="apple-touch-icon" href="./assets/img/apple-touch-icon.png" />
 
-    <title>Volodymyr Yahello | Python SDET &amp; Cybersecurity</title>
-
-    <!-- Fonts + styles -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preconnect" href="https://cdn.jsdelivr.net" />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Nunito+Sans:wght@400;700&display=swap" />
-    <link rel="stylesheet" href="./assets/css/main.css?v=4" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.11.0/devicon.min.css" />
+    <!-- Fonts + styles: self-hosted, no third-party requests -->
+    <link rel="preload" href="./assets/fonts/archivo-var-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="./assets/css/main.css?v=5" />
+    <script>document.documentElement.classList.add('js')</script>
+    <script defer src="./assets/js/main.js?v=4"></script>
 
     <!-- Structured data: person -->
     <script type="application/ld+json">
@@ -46,6 +48,8 @@
       "image": "https://vyahello.pro/assets/img/me.jpg",
       "jobTitle": "Python SDET & Cybersecurity Engineer",
       "email": "mailto:vyahello@gmail.com",
+      "nationality": { "@type": "Country", "name": "Ukraine" },
+      "knowsAbout": ["Python", "Test automation", "pytest", "CI/CD", "Penetration testing", "Vulnerability assessment", "Linux and Windows hardening"],
       "sameAs": [
         "https://www.linkedin.com/in/volodymyr-yahello",
         "https://github.com/vyahello",
@@ -60,341 +64,401 @@
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
 
-    <!-- Hero -->
-    <div id="particles-js">
-      <header class="header">
-        <p class="hero-prompt" aria-hidden="true">~$ whoami</p>
-        <h1 class="site-title">Volodymyr Yahello</h1>
-        <p class="site-description">Python SDET &amp; Automation Engineer • Cybersecurity</p>
-
-        <div class="header-icons">
-          <a
-            class="icon fa fa-linkedin"
-            aria-label="My LinkedIn profile"
-            title="LinkedIn"
-            target="_blank"
-            rel="me noopener noreferrer"
-            href="https://www.linkedin.com/in/volodymyr-yahello"
-          ></a>
-          <a
-            class="icon fa fa-github-alt"
-            aria-label="My GitHub profile"
-            title="GitHub"
-            target="_blank"
-            rel="me noopener noreferrer"
-            href="https://github.com/vyahello"
-          ></a>
-          <a
-            class="icon fa fa-twitter"
-            aria-label="My Twitter profile"
-            title="Twitter"
-            target="_blank"
-            rel="me noopener noreferrer"
-            href="https://twitter.com/vyahello"
-          ></a>
-          <!-- TikTok: Font Awesome 4.7 has no TikTok glyph, so the mark is inlined as SVG -->
-          <a
-            class="icon icon-tiktok"
-            aria-label="My TikTok profile"
-            title="TikTok"
-            target="_blank"
-            rel="me noopener noreferrer"
-            href="https://tiktok.com/@vyahello"
-          >
-            <svg viewBox="0 0 448 512" aria-hidden="true" focusable="false">
-              <path d="M448 209.9a210.1 210.1 0 0 1-122.8-39.3v178.8A162.6 162.6 0 1 1 185 188.3v89.9a74.6 74.6 0 1 0 52.2 71.2V0h88a121.2 121.2 0 0 0 1.9 22.2 122.2 122.2 0 0 0 53.9 80.2 121.4 121.4 0 0 0 67 20.1z" />
-            </svg>
-          </a>
-          <a
-            class="icon fa fa-stack-overflow"
-            aria-label="My Stack Overflow profile"
-            title="Stack Overflow"
-            target="_blank"
-            rel="me noopener noreferrer"
-            href="https://stackoverflow.com/users/7636378/vladimir-yahello"
-          ></a>
-          <a
-            class="icon fa fa-envelope"
-            aria-label="Send me an email"
-            title="vyahello@gmail.com"
-            href="mailto:vyahello@gmail.com"
-          ></a>
-        </div>
-
-        <nav class="header-links" aria-label="Site sections">
-          <a class="link" href="#about">About Me</a>
-          <a class="link" href="#highlights">Highlights</a>
-          <a class="link" href="#experience">Experience</a>
-          <a class="link" href="#projects">Pet projects</a>
-          <a class="link" href="./resume.pdf" target="_blank" rel="noopener">Resume</a>
-          <!-- <a class="link" href="./blog/posts.html">Blog</a> -->
-        </nav>
-      </header>
-      <a class="down" href="#about" aria-label="Scroll down to the About section"
-        ><i class="icon fa fa-chevron-down" aria-hidden="true"></i
-      ></a>
-    </div>
+    <header class="top wrap" id="top">
+      <a class="wordmark" href="#top" aria-label="vyahello, back to the top">vyahello</a>
+      <nav class="top-nav" aria-label="Sections">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="./resume.pdf" type="application/pdf">Résumé<span class="sr-only"> (PDF)</span></a>
+      </nav>
+    </header>
 
     <main id="main" tabindex="-1">
-      <!-- About Section -->
-      <section id="about" aria-labelledby="about-title">
-        <!-- Intro card: photo + bio in a single frame -->
-        <div class="about-intro-card">
-          <img
-            src="./assets/img/me.webp"
-            alt="Portrait of Volodymyr Yahello"
-            class="about-avatar"
-            width="140"
-            height="140"
-            decoding="async"
-          />
-          <h2 id="about-title">About me</h2>
-          <p>
-            Hey there 👋 I am a passionate Python/SDET/QA engineer from Ukraine 🇺🇦 with over
-            9 years of commercial experience — 7 years in test automation &amp; quality engineering,
-            and the last 2 years as a Cybersecurity Engineer.
-          </p>
-          <p>
-            I help teams design reliable test automation ecosystems, improve release confidence,
-            and ship quality faster. In recent years I have been diving into ethical hacking and
-            penetration testing alongside my core automation work.
-          </p>
-          <p>
-            I enjoy solving complex problems across Python, Linux, Windows (security policies),
-            networking, CI/CD, and web backends 🛡️.
-          </p>
-        </div>
-
-        <!-- Tech stack card -->
-        <div class="section-card">
-          <h3>Tech stack</h3>
-          <div class="user">
-            <div class="tech">
-              <h4>Languages</h4>
-              <div class="tech-icons">
-                <i class="devicon-python-plain-wordmark colored" title="Python" aria-hidden="true"></i>
-                <i class="devicon-bash-plain colored" title="Bash" aria-hidden="true"></i>
-                <i class="devicon-groovy-plain colored" title="Groovy" aria-hidden="true"></i>
-                <span class="sr-only">Python, Bash, Groovy</span>
-              </div>
-              <p>Preferred languages for system programming and automation.</p>
-            </div>
-            <div class="tech">
-              <h4>Tools</h4>
-              <div class="tech-icons">
-                <i class="devicon-linux-plain" title="Linux" aria-hidden="true"></i>
-                <i class="devicon-windows8-original colored" title="Windows" aria-hidden="true"></i>
-                <i class="devicon-docker-plain-wordmark colored" title="Docker" aria-hidden="true"></i>
-                <i class="devicon-git-plain-wordmark colored" title="Git" aria-hidden="true"></i>
-                <i class="devicon-jenkins-line" title="Jenkins" aria-hidden="true"></i>
-                <span class="pytest-mark" title="pytest">py<b>test</b></span>
-                <span class="sr-only">Linux, Windows, Docker, Git, Jenkins, pytest</span>
-              </div>
-              <p>Preferred tools for system engineering, testing, and OS security.</p>
-            </div>
-            <div class="tech">
-              <h4>Security</h4>
-              <div class="tech-icons">
-                <i class="fa fa-shield" title="Hardening" aria-hidden="true"></i>
-                <i class="fa fa-bug" title="Vulnerability assessment" aria-hidden="true"></i>
-                <i class="fa fa-crosshairs" title="Penetration testing" aria-hidden="true"></i>
-                <i class="fa fa-lock" title="Access control" aria-hidden="true"></i>
-                <span class="sr-only">Hardening, vulnerability assessment, penetration testing, access control</span>
-              </div>
-              <p>Ethical hacking, penetration testing, SAST/DAST, vulnerability assessments.</p>
-            </div>
-          </div>
-        </div>
-
-        <div id="highlights" class="section-card">
-          <h3>Professional highlights</h3>
-          <div class="highlight-grid">
-            <div class="highlight-item">
-              <h4>Test automation architecture</h4>
-              <p>Built scalable Pytest frameworks with API/UI abstractions and security-focused test coverage — 7 years hardening release confidence across Python projects.</p>
-            </div>
-            <div class="highlight-item">
-              <h4>CI/CD quality &amp; security gates</h4>
-              <p>Integrated static analysis, security checks, smart test selection, and release controls into pipelines to reduce risks and accelerate delivery.</p>
-            </div>
-            <div class="highlight-item">
-              <h4>Ethical hacking &amp; penetration testing</h4>
-              <p>Conducting web and network penetration tests, vulnerability assessments, and SAST/DAST integration as a Cybersecurity Engineer over the past 2 years.</p>
-            </div>
-            <div class="highlight-item">
-              <h4>OS security — Linux &amp; Windows</h4>
-              <p>Applying security policies, hardening configurations, and managing access controls across Linux and Windows environments.</p>
-            </div>
-          </div>
-        </div>
-
-        <div id="experience" class="section-card">
-          <h3>What I can help your team with</h3>
-          <ul class="experience-list">
-            <li>Designing end-to-end test strategies for web services and distributed systems, including security test scenarios.</li>
-            <li>Creating robust Python automation (API, integration, regression, and security testing).</li>
-            <li>Stabilizing flaky suites and improving quality/security feedback in CI pipelines.</li>
-            <li>Conducting penetration tests and vulnerability assessments for web and network targets.</li>
-            <li>Applying and auditing security policies on Linux and Windows environments.</li>
-            <li>Driving quality and security culture with actionable metrics and engineering collaboration.</li>
-          </ul>
+      <!-- ── Hero: the name, then what I do ── -->
+      <section class="hero wrap" aria-labelledby="hero-title">
+        <h1 class="hero-title lines" id="hero-title">
+          <span class="line"><span data-line>Volodymyr</span></span>
+          <span class="line"><span data-line>Yahello</span></span>
+        </h1>
+        <div class="hero-foot">
+          <p class="hero-lede">Seven years as a Python SDET, two as a cybersecurity engineer. I build tests teams trust, then find what they missed.</p>
+          <a class="button" href="mailto:vyahello@gmail.com?subject=Hello%20Volodymyr">Email me</a>
         </div>
       </section>
 
-      <!-- Projects Section -->
-      <section id="projects" aria-labelledby="projects-title">
-        <div class="user-details">
-          <h2 id="projects-title">Pet projects</h2>
+      <!-- ── CyberAlertX ── -->
+      <section class="cax" id="work" aria-labelledby="cax-title">
+        <div class="wrap grid cax-head">
+          <h2 class="head" id="cax-title" data-reveal>CyberAlertX</h2>
+          <div class="cax-intro">
+            <p class="lead" data-reveal>A cyber threat briefing in English and Ukrainian. It reads trusted security sources and turns each story into a short, sourced brief: what happened, who is affected and what to do.</p>
+            <p class="cax-actions" data-reveal>
+              <a class="button" href="https://cyberalertx.com/en">Read today’s briefing</a>
+              <a class="link" href="https://github.com/vyahello/cyberalertx">Source on GitHub</a>
+            </p>
+          </div>
         </div>
 
-        <div class="projects-grid">
+        <div class="wrap grid cax-shots">
+          <figure class="cax-desk" data-reveal>
+            <div class="shutter"><img
+              src="./assets/img/work/cyberalertx-home-1200.webp"
+              srcset="./assets/img/work/cyberalertx-home-1200.webp 1200w, ./assets/img/work/cyberalertx-home-2000.webp 2000w"
+              sizes="(min-width: 48em) 72vw, 100vw"
+              width="1200" height="750" loading="lazy" decoding="async"
+              alt="The CyberAlertX homepage: the title ‘Cyber threat briefing’, a week of 90 briefs counted by severity, and the top story, Cisco email security gateways under attack, with its illustration"
+            /></div>
+            <figcaption>The English edition on 10 December 2026: a week by severity, then the lead story.</figcaption>
+          </figure>
+          <figure class="cax-phone" data-reveal>
+            <video class="cax-video" muted loop playsinline preload="none" width="480" height="1038"
+              poster="./assets/img/work/cyberalertx-phone.webp"
+              aria-label="Screen recording: scrolling the CyberAlertX briefing on a phone, from the week by severity to the lead story and the feed">
+              <source src="./assets/img/work/cyberalertx-phone.mp4" type="video/mp4" />
+            </video>
+            <figcaption>The 10 December edition on a phone, scrolling. <button class="video-toggle" type="button" hidden>Pause</button></figcaption>
+          </figure>
+        </div>
 
-          <div class="project-card">
-            <div class="project-card-image">
-              <img
-                alt="CyberAlertX landing page — cyber threats, before they hit you"
-                src="./assets/img/cyberalertx.webp"
-                width="1200" height="600" loading="lazy" decoding="async"
-              />
+        <div class="wrap grid cax-facts">
+          <div class="facts">
+            <p class="fact" data-reveal><span class="fact-num">30 min</span> <span class="fact-text">between source checks. BleepingComputer, The Hacker News and CISA are read all day; new briefs are written every hour.</span></p>
+            <p class="fact" data-reveal><span class="fact-num">EN / UA</span> <span class="fact-text">Every brief in both languages, each edition with its own Telegram and Threads accounts.</span></p>
+          </div>
+          <div class="how">
+            <h3 class="how-title" data-reveal>How it works</h3>
+            <dl class="how-list">
+              <div data-reveal>
+                <dt>Evidence apart from severity</dt>
+                <dd>Whether a flaw is exploited, or data was taken, is checked in the source text and reported on its own. A scary headline never becomes a claim the source doesn’t make.</dd>
+              </div>
+              <div data-reveal>
+                <dt>AI writes, rules check</dt>
+                <dd>Claude drafts each brief in both languages. CVEs, numbers and attribution are checked against the source, and a scorecard flags doubtful briefs for an editor.</dd>
+              </div>
+              <div data-reveal>
+                <dt>Run like production</dt>
+                <dd>Python 3.12, FastAPI and Next.js 15 on Ubuntu behind Cloudflare. Strict mypy, CI on every push, immutable releases and a one-step rollback.</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+
+        <div class="strip">
+          <div class="wrap strip-head">
+            <h3 class="strip-title" data-reveal>A picture for every story</h3>
+            <p data-reveal>Each illustration is drawn on the server as SVG from the story’s verified facts. No stock photos, no publisher images, no image models.</p>
+          </div>
+          <div class="strip-view" tabindex="0" role="region" aria-label="CyberAlertX story illustrations">
+            <ul class="strip-track">
+              <li><img src="./assets/img/work/ill-cisco.webp" width="640" height="360" loading="lazy" decoding="async" alt="Illustration: a Cisco email security gateway marked ‘Exploited’, with a burst where it is hit" /></li>
+              <li><img src="./assets/img/work/ill-cloud-key.webp" width="640" height="360" loading="lazy" decoding="async" alt="Illustration: a key turned in the keyhole of a HashiCorp cloud service" /></li>
+              <li><img src="./assets/img/work/ill-kev.webp" width="640" height="360" loading="lazy" decoding="async" alt="Illustration: the CISA catalogue of known exploited vulnerabilities, listing four new CVEs" /></li>
+              <li><img src="./assets/img/work/ill-records.webp" width="640" height="360" loading="lazy" decoding="async" alt="Illustration: an opened envelope with employee record cards rising out of it" /></li>
+              <li><img src="./assets/img/work/ill-ransomware.webp" width="640" height="360" loading="lazy" decoding="async" alt="Illustration: a ransomware report cover for the Emperador group, over a padlock" /></li>
+              <li><img src="./assets/img/work/ill-cyberpower.webp" width="640" height="360" loading="lazy" decoding="async" alt="Illustration: a laptop receiving a patch for CyberPower PowerPanel, marked ‘Patch available’" /></li>
+              <li><img src="./assets/img/work/ill-industrial.webp" width="640" height="360" loading="lazy" decoding="async" alt="Illustration: industrial controller hardware on a DIN rail, under an ‘Advisory’ label" /></li>
+              <li><img src="./assets/img/work/ill-flaws.webp" width="640" height="360" loading="lazy" decoding="async" alt="Illustration: a Sunhillo Sureline advisory marked ‘Disclosed’, with five flaws, one marker per flaw" /></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── iPhone apps ── -->
+      <section class="apps wrap" id="apps" aria-labelledby="apps-title">
+        <div class="grid apps-head">
+          <h2 class="head" id="apps-title" data-reveal>Two iPhone apps</h2>
+          <p class="apps-intro" data-reveal>Designed, built and shipped on my own, in English and Ukrainian. Both keep your data on the phone: no accounts, no servers, no tracking.</p>
+        </div>
+        <div class="grid apps-band">
+          <article class="app" aria-labelledby="penni-title">
+            <div class="app-shots">
+              <img src="./assets/img/work/penni-expenses.webp" width="600" height="1304" loading="lazy" decoding="async" data-reveal alt="Penni: this month’s spending, $201, with today’s expenses listed by category" />
+              <img src="./assets/img/work/penni-statistics.webp" width="600" height="1304" loading="lazy" decoding="async" data-reveal alt="Penni: monthly statistics, a donut chart by category and spending by week" />
             </div>
-            <div class="project-card-body">
-              <h3>CyberAlertX — live threat intel</h3>
-              <p>
-                Cybersecurity intelligence platform: RSS ingestion, AI-powered editorial
-                analysis, and calm, scannable threat updates in English and Ukrainian —
-                what happened, who's hit, what to do. FastAPI + Next.js, with auto-published
-                Telegram channels; source on
-                <a href="https://github.com/vyahello/cyberalertx" target="_blank" rel="noopener noreferrer">GitHub</a>.
-              </p>
-              <a class="project-link" target="_blank" rel="noopener noreferrer"
-                 aria-label="Open CyberAlertX live site"
-                 href="https://cyberalertx.com">Check it out! <i class="fa fa-external-link" aria-hidden="true"></i></a>
+            <h3 class="app-name" id="penni-title" data-reveal>Penni</h3>
+            <p data-reveal>A private expense tracker in three currencies, with budgets and monthly statistics. Everything stays on your iPhone.</p>
+            <p class="app-links" data-reveal>
+              <a class="button" href="https://apps.apple.com/app/penni-private/id6770939734">Penni on the App Store</a>
+              <a class="link" href="./penni/">Website</a>
+            </p>
+          </article>
+          <article class="app" aria-labelledby="perlyna-title">
+            <div class="app-shots">
+              <img src="./assets/img/work/perlyna-home.webp" width="600" height="1304" loading="lazy" decoding="async" data-reveal alt="Perlyna: 212 days until the wedding, readiness 62 of 100, and progress on tasks, budget and guests" />
+              <img src="./assets/img/work/perlyna-budget.webp" width="600" height="1304" loading="lazy" decoding="async" data-reveal alt="Perlyna: the wedding budget, 64% spent, broken down by venue, catering, photo and more" />
+            </div>
+            <h3 class="app-name" id="perlyna-title" data-reveal>Perlyna</h3>
+            <p data-reveal>A calm wedding planner: a countdown to the day, the plan, the budget and the guest list. Private and fully offline.</p>
+            <p class="app-links" data-reveal>
+              <a class="button" href="https://apps.apple.com/app/id6777223455">Perlyna on the App Store</a>
+              <a class="link" href="./perlyna/">Website</a>
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ── Live linter: my flake8 rules, in the browser ── -->
+      <section class="lint field-green" id="lint" aria-labelledby="lint-title">
+        <div class="wrap">
+          <div class="grid lint-head">
+            <h2 class="head" id="lint-title" data-reveal>Type a line of Python</h2>
+            <p data-reveal>My two flake8 plugins read it as you type. These are their rules and messages, ported to run in your browser.</p>
+          </div>
+          <div class="lint-ui" data-ui>
+            <label class="sr-only" for="lint-input">A line of Python for the linters to check</label>
+            <input class="lint-input" id="lint-input" type="text" value="print(api_key)" maxlength="120"
+              spellcheck="false" autocomplete="off" autocapitalize="off" autocorrect="off" enterkeyhint="done"
+              aria-describedby="lint-status" />
+            <div class="grid lint-body">
+              <pre class="lint-out" id="lint-out"><code><span class="t-prompt">$</span> flake8 app.py
+<span class="t-path">app.py:1:1:</span> <span class="t-code">DB100</span> print() function usage is detected
+<span class="t-prompt">$</span> echo $?
+1</code></pre>
+              <div class="lint-try">
+                <p id="lint-try-label">Or try one of these:</p>
+                <ul aria-labelledby="lint-try-label">
+                  <li><button type="button" data-code="breakpoint()"><code>breakpoint()</code></button></li>
+                  <li><button type="button" data-code="import pdb; pdb.set_trace()"><code>import pdb; pdb.set_trace()</code></button></li>
+                  <li><button type="button" data-code="class user: pass"><code>class user: pass</code></button></li>
+                  <li><button type="button" data-code="log.info(&quot;deployed&quot;)"><code>log.info("deployed")</code></button></li>
+                </ul>
+              </div>
+            </div>
+            <p class="sr-only" id="lint-status" aria-live="polite">1 problem: DB100, print() function usage is detected.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── Open-source tools ── -->
+      <section class="tools wrap" id="tools" aria-labelledby="tools-title">
+        <h2 class="head" id="tools-title" data-reveal>Open-source tools</h2>
+        <div class="grid tools-body">
+          <ul class="tool-list">
+            <li class="tool is-active" data-preview="pv-debug" data-reveal>
+              <h3><a href="https://vyahello.pro/flake8-debug">flake8-debug</a></h3>
+              <p>Keeps print, breakpoint and pdb.set_trace out of production code.</p>
+              <span class="tool-kind">flake8 plugin</span>
+            </li>
+            <li class="tool" data-preview="pv-order" data-reveal>
+              <h3><a href="https://vyahello.pro/flake8-cls-attr-order">flake8-cls-attr-order</a></h3>
+              <p>Checks the order of class constants and methods, so reviewers can stop asking.</p>
+              <span class="tool-kind">flake8 plugin</span>
+            </li>
+            <li class="tool" data-preview="pv-emoji" data-reveal>
+              <h3><a href="https://utestpy.github.io/pytest-emoji-output">pytest-emoji-output</a></h3>
+              <p>Adds emoji to pytest results: a friendly way into how pytest plugins work.</p>
+              <span class="tool-kind">pytest plugin</span>
+            </li>
+            <li class="tool" data-preview="pv-pep8" data-reveal>
+              <h3><a href="https://upymake.github.io/enforce-pep8">enforce-pep8</a></h3>
+              <p>A metaclass that stops non-Pythonic classes the moment they are defined.</p>
+              <span class="tool-kind">Python package</span>
+            </li>
+            <li class="tool" data-preview="pv-urequest" data-reveal>
+              <h3><a href="https://upymake.github.io/urequest">urequest</a></h3>
+              <p>An object-oriented HTTP client over requests, for clean, testable code.</p>
+              <span class="tool-kind">HTTP client</span>
+            </li>
+          </ul>
+
+          <div class="tool-previews" data-ui>
+            <figure class="preview is-active" id="pv-debug">
+              <pre><code><span class="t-prompt">$</span> flake8 foo.py
+<span class="t-path">foo.py:7:5:</span> <span class="t-code">DB100</span> print() function usage is detected
+<span class="t-path">foo.py:8:5:</span> <span class="t-code">DB200</span> breakpoint() function usage is detected
+<span class="t-path">foo.py:9:5:</span> <span class="t-code">DB201</span> breakpointhook() function usage is detected
+<span class="t-path">foo.py:10:5:</span> <span class="t-code">DB300</span> set_trace() function usage is detected</code></pre>
+              <figcaption>flake8-debug on a file full of debug calls</figcaption>
+            </figure>
+            <figure class="preview" id="pv-order">
+              <pre><code><span class="t-prompt">$</span> flake8 cls.py
+<span class="t-path">cls.py:1:1:</span> <span class="t-code">CL100</span> "foo" class name should start with upper case letter
+<span class="t-path">cls.py:1:1:</span> <span class="t-code">CL101</span> wrong "foo" class constants order, should be "ABRA, BAR"
+<span class="t-path">cls.py:6:5:</span> <span class="t-code">CL200</span> "smethod" @staticmethod is detected, should be converted to function</code></pre>
+              <figcaption>flake8-cls-attr-order on a class written in a hurry</figcaption>
+            </figure>
+            <figure class="preview" id="pv-emoji">
+              <img src="./assets/img/work/pytest-emoji-output.webp" width="1100" height="514" loading="lazy" decoding="async"
+                alt="Terminal: pytest --emoji-out marks test_fail with an angry face and ‘Oh crap, it is failed’, test_pass with a halo face and ‘Yes sir, it is passed’; 1 failed, 1 passed in 0.06s" />
+              <figcaption>pytest-emoji-output on one passing and one failing test</figcaption>
+            </figure>
+            <figure class="preview" id="pv-pep8">
+              <pre><code><span class="t-prompt">&gt;&gt;&gt;</span> class stylish(AbstractStyle):
+<span class="t-prompt">...</span>     def name(self) -&gt; None:
+<span class="t-prompt">...</span>         pass
+Traceback (most recent call last):
+  File "&lt;stdin&gt;", line 1, in &lt;module&gt;
+  <span class="t-code">punish.style.BadClassNameError</span>
+Class name 'stylish' specified in lowercase. Consider to use camelcase style!</code></pre>
+              <figcaption>enforce-pep8 refusing a lowercase class name</figcaption>
+            </figure>
+            <figure class="preview" id="pv-urequest">
+              <pre><code><span class="t-prompt">&gt;&gt;&gt;</span> with HttpSession() as session:
+<span class="t-prompt">...</span>     response = session.get(
+<span class="t-prompt">...</span>         HttpUrl(host="xkcd.com", path="info.0.json")
+<span class="t-prompt">...</span>     )
+<span class="t-prompt">...</span>     response.status()
+<span class="t-prompt">...</span>
+<span class="t-pass">&lt;HTTPStatus.OK: 200&gt;</span></code></pre>
+              <figcaption>urequest fetching JSON with nothing but objects</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── Everything else, shelved like book spines ── -->
+      <section class="shelf-sec wrap" id="github" aria-labelledby="shelf-title">
+        <div class="shelf-head">
+          <h2 class="head" id="shelf-title" data-reveal>More on GitHub</h2>
+          <p data-reveal>A selection from over a hundred public repositories, by kind:
+            <span class="tag t-sec">Security</span> <span class="tag t-test">Testing</span>
+            <span class="tag t-py">Python</span> <span class="tag t-app">Apps and bots</span></p>
+        </div>
+        <ul class="shelf" data-reveal>
+          <li><a class="spine t-sec" href="https://github.com/vyahello/cyberalertx"><span class="spine-name">cyberalertx</span> <span class="spine-tag">Security</span></a></li>
+          <li><a class="spine t-sec" href="https://github.com/vyahello/CVE-2026-31431"><span class="spine-name">CVE-2026-31431</span> <span class="spine-tag">Security</span></a></li>
+          <li><a class="spine t-sec" href="https://github.com/vyahello/tpwrctl"><span class="spine-name">tpwrctl</span> <span class="spine-tag">Security</span></a></li>
+          <li><a class="spine t-sec" href="https://github.com/vyahello/qn85ctl"><span class="spine-name">qn85ctl</span> <span class="spine-tag">Security</span></a></li>
+          <li><a class="spine t-test" href="https://github.com/vyahello/flake8-debug"><span class="spine-name">flake8-debug</span> <span class="spine-tag">Testing</span></a></li>
+          <li><a class="spine t-test" href="https://github.com/vyahello/flake8-cls-attr-order"><span class="spine-name">flake8-cls-attr-order</span> <span class="spine-tag">Testing</span></a></li>
+          <li><a class="spine t-test" href="https://github.com/utestpy/pytest-emoji-output"><span class="spine-name">pytest-emoji-output</span> <span class="spine-tag">Testing</span></a></li>
+          <li><a class="spine t-test" href="https://github.com/upymake/enforce-pep8"><span class="spine-name">enforce-pep8</span> <span class="spine-tag">Testing</span></a></li>
+          <li><a class="spine t-test" href="https://github.com/vyahello/pep8-checker"><span class="spine-name">pep8-checker</span> <span class="spine-tag">Testing</span></a></li>
+          <li><a class="spine t-test" href="https://github.com/vyahello/pytest-bootcamp"><span class="spine-name">pytest-bootcamp</span> <span class="spine-tag">Testing</span></a></li>
+          <li><a class="spine t-test" href="https://github.com/vyahello/unittest-bootcamp"><span class="spine-name">unittest-bootcamp</span> <span class="spine-tag">Testing</span></a></li>
+          <li><a class="spine t-test" href="https://github.com/vyahello/python-puzzles"><span class="spine-name">python-puzzles</span> <span class="spine-tag">Testing</span></a></li>
+          <li><a class="spine t-test" href="https://github.com/vyahello/commit-message-hook"><span class="spine-name">commit-message-hook</span> <span class="spine-tag">Testing</span></a></li>
+          <li><a class="spine t-py" href="https://github.com/vyahello/python-ood"><span class="spine-name">python-ood</span> <span class="spine-tag">Python</span></a></li>
+          <li><a class="spine t-py" href="https://github.com/vyahello/python-design"><span class="spine-name">python-design</span> <span class="spine-tag">Python</span></a></li>
+          <li><a class="spine t-py" href="https://github.com/upymake/urequest"><span class="spine-name">urequest</span> <span class="spine-tag">Python</span></a></li>
+          <li><a class="spine t-py" href="https://github.com/vyahello/fast-weather-api"><span class="spine-name">fast-weather-api</span> <span class="spine-tag">Python</span></a></li>
+          <li><a class="spine t-py" href="https://github.com/vyahello/async-weather-api"><span class="spine-name">async-weather-api</span> <span class="spine-tag">Python</span></a></li>
+          <li><a class="spine t-py" href="https://github.com/vyahello/python-algorithms"><span class="spine-name">python-algorithms</span> <span class="spine-tag">Python</span></a></li>
+          <li><a class="spine t-py" href="https://github.com/vyahello/upgrade-python-kata"><span class="spine-name">upgrade-python-kata</span> <span class="spine-tag">Python</span></a></li>
+          <li><a class="spine t-py" href="https://github.com/vyahello/quotes"><span class="spine-name">quotes</span> <span class="spine-tag">Python</span></a></li>
+          <li><a class="spine t-py" href="https://github.com/vyahello/pypi-fastapi-clone"><span class="spine-name">pypi-fastapi-clone</span> <span class="spine-tag">Python</span></a></li>
+          <li><a class="spine t-py" href="https://github.com/vyahello/complainer"><span class="spine-name">complainer</span> <span class="spine-tag">Python</span></a></li>
+          <li><a class="spine t-py" href="https://github.com/vyahello/snakegame-cli"><span class="spine-name">snakegame-cli</span> <span class="spine-tag">Python</span></a></li>
+          <li><a class="spine t-app" href="./penni/"><span class="spine-name">penni</span> <span class="spine-tag">Apps and bots</span></a></li>
+          <li><a class="spine t-app" href="./perlyna/"><span class="spine-name">perlyna</span> <span class="spine-tag">Apps and bots</span></a></li>
+          <li><a class="spine t-app" href="https://github.com/vyahello/dbaylo"><span class="spine-name">dbaylo</span> <span class="spine-tag">Apps and bots</span></a></li>
+          <li><a class="spine t-app" href="https://github.com/vyahello/hoba"><span class="spine-name">hoba</span> <span class="spine-tag">Apps and bots</span></a></li>
+          <li><a class="spine t-app" href="https://github.com/vyahello/remy"><span class="spine-name">remy</span> <span class="spine-tag">Apps and bots</span></a></li>
+          <li><a class="spine t-app" href="https://github.com/vyahello/findpic"><span class="spine-name">findpic</span> <span class="spine-tag">Apps and bots</span></a></li>
+          <li><a class="spine t-app" href="https://github.com/vyahello/speedtest"><span class="spine-name">speedtest</span> <span class="spine-tag">Apps and bots</span></a></li>
+          <li><a class="spine t-app" href="https://github.com/vyahello/guess-the-melody"><span class="spine-name">guess-the-melody</span> <span class="spine-tag">Apps and bots</span></a></li>
+          <li><a class="spine t-app" href="https://github.com/vyahello/currency-converter-bot"><span class="spine-name">currency-converter-bot</span> <span class="spine-tag">Apps and bots</span></a></li>
+          <li><a class="spine t-app" href="https://github.com/vyahello/calorie-counter"><span class="spine-name">calorie-counter</span> <span class="spine-tag">Apps and bots</span></a></li>
+        </ul>
+        <p class="shelf-more" data-reveal><a class="link" href="https://github.com/vyahello?tab=repositories">All repositories on GitHub</a></p>
+      </section>
+
+      <!-- ── About ── -->
+      <section class="about wrap" id="about" aria-labelledby="about-title">
+        <div class="about-row">
+          <div class="about-main">
+            <h2 class="head" id="about-title" data-reveal>About me</h2>
+            <p class="about-text" data-reveal>I’m a Python engineer from Ukraine. For seven years I built test automation for web services and distributed systems: pytest frameworks with API and UI layers, quality gates in CI, suites that stay green for the right reasons. For the last two I’ve worked in cybersecurity: penetration tests, vulnerability assessments, SAST and DAST, and hardening Linux and Windows.</p>
+          </div>
+          <div class="about-side">
+            <img class="portrait" src="./assets/img/me.webp" width="280" height="280" loading="lazy" decoding="async" alt="Portrait of Volodymyr Yahello" data-reveal />
+            <dl class="facts-list" data-reveal>
+              <div><dt>Based in</dt><dd>Ukraine</dd></div>
+              <div><dt>Test automation</dt><dd>7 years, Python SDET</dd></div>
+              <div><dt>Cybersecurity</dt><dd>2 years, engineer</dd></div>
+              <div><dt>Works in</dt><dd>English, Ukrainian</dd></div>
+            </dl>
+          </div>
+        </div>
+        <div class="about-row about-record">
+          <h3 class="record-title" data-reveal>Stack</h3>
+          <div class="record-lists">
+            <div data-reveal>
+              <h4>Languages</h4>
+              <ul><li>Python</li><li>Bash</li><li>Groovy</li></ul>
+            </div>
+            <div data-reveal>
+              <h4>Testing and delivery</h4>
+              <ul><li>pytest</li><li>Docker</li><li>Jenkins</li><li>Git</li><li>CI/CD pipelines</li></ul>
+            </div>
+            <div data-reveal>
+              <h4>Security</h4>
+              <ul><li>Penetration testing</li><li>Vulnerability assessment</li><li>SAST and DAST</li><li>Access control</li></ul>
+            </div>
+            <div data-reveal>
+              <h4>Systems</h4>
+              <ul><li>Linux</li><li>Windows security policies</li><li>Networking</li><li>Web backends</li></ul>
             </div>
           </div>
+        </div>
+      </section>
 
-          <div class="project-card">
-            <div class="project-card-image">
-              <img
-                alt="Terminal output of the flake8-debug plugin"
-                src="./assets/img/debug.webp"
-                width="1000" height="342" loading="lazy" decoding="async"
-              />
-            </div>
-            <div class="project-card-body">
-              <h3>Avoid debug functions usage</h3>
-              <p>
-                A common issue for engineers is leaving debug calls in production code.
-                This <a href="https://flake8.pycqa.org/en/latest/">flake8</a> plugin forbids
-                <strong>print</strong>, <strong>breakpoint</strong>, and <strong>pdb.set_trace</strong>
-                from making it into production.
-              </p>
-              <a class="project-link" target="_blank" rel="noopener noreferrer"
-                 aria-label="Open the flake8-debug project"
-                 href="https://vyahello.pro/flake8-debug">Check it out! <i class="fa fa-external-link" aria-hidden="true"></i></a>
-            </div>
+      <!-- ── What I can help with ── -->
+      <section class="help wrap" id="help" aria-labelledby="help-title">
+        <h2 class="head" id="help-title" data-reveal>How I can help</h2>
+        <ul class="help-list">
+          <li data-reveal><span class="help-what">Test strategy</span> <span class="help-how">End-to-end plans for web services and distributed systems, with security scenarios built in.</span></li>
+          <li data-reveal><span class="help-what">Python automation</span> <span class="help-how">API, integration, regression and security tests your team will keep running.</span></li>
+          <li data-reveal><span class="help-what">Stable pipelines</span> <span class="help-how">Flaky suites fixed. Static analysis, security checks and smart test selection in CI.</span></li>
+          <li data-reveal><span class="help-what">Penetration tests</span> <span class="help-how">Web and network targets, with a vulnerability assessment you can act on.</span></li>
+          <li data-reveal><span class="help-what">System hardening</span> <span class="help-how">Security policies for Linux and Windows, applied, audited and kept.</span></li>
+          <li data-reveal><span class="help-what">Quality culture</span> <span class="help-how">Metrics people act on, shared by developers, QA and security.</span></li>
+        </ul>
+      </section>
+
+      <!-- ── Contact ── -->
+      <section class="contact field-paper" id="contact" aria-labelledby="contact-title">
+        <div class="wrap contact-inner">
+          <h2 class="contact-lede" id="contact-title" data-reveal>Need tests you can trust, or a second look at your security?</h2>
+          <a class="contact-email" href="mailto:vyahello@gmail.com?subject=Hello%20Volodymyr" data-reveal>vyahello@gmail.com</a>
+          <div class="contact-foot">
+            <p>Based in Ukraine. <a class="link-plain" href="./resume.pdf" type="application/pdf">Résumé (PDF)</a></p>
+            <ul class="socials" aria-label="Elsewhere">
+              <li><a href="https://www.linkedin.com/in/volodymyr-yahello" rel="me">LinkedIn</a></li>
+              <li><a href="https://github.com/vyahello" rel="me">GitHub</a></li>
+              <li><a href="https://twitter.com/vyahello" rel="me">X</a></li>
+              <li><a href="https://tiktok.com/@vyahello" rel="me">TikTok</a></li>
+              <li><a href="https://stackoverflow.com/users/7636378/vladimir-yahello" rel="me">Stack Overflow</a></li>
+            </ul>
           </div>
-
-          <div class="project-card">
-            <div class="project-card-image">
-              <img
-                alt="Code sample checked by the flake8 class attribute order plugin"
-                src="./assets/img/flake8.webp"
-                width="387" height="190" loading="lazy" decoding="async"
-              />
-            </div>
-            <div class="project-card-body">
-              <h3>Manage order of class attributes</h3>
-              <p>
-                Tired of "please sort attributes alphabetically" review comments?
-                This <a href="https://flake8.pycqa.org/en/latest/">flake8</a> plugin
-                automates class attribute ordering checks via static analysis so no human
-                intervention is needed.
-              </p>
-              <a class="project-link" target="_blank" rel="noopener noreferrer"
-                 aria-label="Open the flake8-cls-attr-order project"
-                 href="https://vyahello.pro/flake8-cls-attr-order">Check it out! <i class="fa fa-external-link" aria-hidden="true"></i></a>
-            </div>
-          </div>
-
-          <div class="project-card">
-            <div class="project-card-image">
-              <img
-                alt="Pytest run with emoji test-result output"
-                src="./assets/img/pytest.webp"
-                width="1000" height="533" loading="lazy" decoding="async"
-              />
-            </div>
-            <div class="project-card-body">
-              <h3>Emoji output for pytest</h3>
-              <p>
-                <a href="https://docs.pytest.org/en/latest/contents.html">Pytest</a> supports
-                custom plugins that extend its CLI output. This plugin adds emoji support to
-                test results — a fun entry point for learning how pytest plugins work.
-              </p>
-              <a class="project-link" target="_blank" rel="noopener noreferrer"
-                 aria-label="Open the pytest-emoji-output project"
-                 href="https://utestpy.github.io/pytest-emoji-output">Check it out! <i class="fa fa-external-link" aria-hidden="true"></i></a>
-            </div>
-          </div>
-
-          <div class="project-card">
-            <div class="project-card-image">
-              <img
-                alt="Diagram of PEP-8 checks enforced by enforce-pep8"
-                src="./assets/img/enforce.webp"
-                width="1000" height="459" loading="lazy" decoding="async"
-              />
-            </div>
-            <div class="project-card-body">
-              <h3>Punishment for bad Python code</h3>
-              <p>
-                Developers coming from Java or JavaScript often write non-pythonic code.
-                <strong>enforce-pep8</strong> diagnoses Python style violations against
-                <a href="https://www.python.org/dev/peps/pep-0008">PEP-8</a> conventions
-                and enforces clean, idiomatic Python.
-              </p>
-              <a class="project-link" target="_blank" rel="noopener noreferrer"
-                 aria-label="Open the enforce-pep8 project"
-                 href="https://upymake.github.io/enforce-pep8">Check it out! <i class="fa fa-external-link" aria-hidden="true"></i></a>
-            </div>
-          </div>
-
-          <div class="project-card">
-            <div class="project-card-image">
-              <img
-                alt="Code sample using the urequest object-oriented HTTP client"
-                src="./assets/img/urequest.webp"
-                width="1000" height="525" loading="lazy" decoding="async"
-              />
-            </div>
-            <div class="project-card-body">
-              <h3>Object-oriented requests library</h3>
-              <p>
-                The popular <a href="https://docs.python-requests.org">requests</a> library
-                exposes a procedural API. <strong>urequest</strong> wraps it with a pure
-                object-oriented HTTP client interface for cleaner, testable abstractions.
-              </p>
-              <a class="project-link" target="_blank" rel="noopener noreferrer"
-                 aria-label="Open the urequest project"
-                 href="https://upymake.github.io/urequest">Check it out! <i class="fa fa-external-link" aria-hidden="true"></i></a>
-            </div>
-          </div>
-
         </div>
       </section>
     </main>
 
     <footer class="footer">
-      <p>&copy; Volodymyr Yahello, <span id="footer-year">2026</span> · <a href="mailto:vyahello@gmail.com">vyahello@gmail.com</a></p>
+      <div class="wrap footer-inner">
+        <div class="grid footer-cols">
+          <div>
+            <h2 class="footer-h">Work</h2>
+            <ul>
+              <li><a href="https://cyberalertx.com/en">CyberAlertX</a></li>
+              <li><a href="./penni/">Penni</a></li>
+              <li><a href="./perlyna/">Perlyna</a></li>
+              <li><a href="#tools">Open-source tools</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer-h">Contact</h2>
+            <ul>
+              <li><a href="mailto:vyahello@gmail.com">vyahello@gmail.com</a></li>
+              <li><a href="./resume.pdf" type="application/pdf">Résumé (PDF)</a></li>
+              <li><a href="https://www.linkedin.com/in/volodymyr-yahello" rel="me">LinkedIn</a></li>
+            </ul>
+          </div>
+          <div class="footer-site">
+            <h2 class="footer-h">This site</h2>
+            <p>No cookies, no trackers, no third-party requests.</p>
+            <p><a href="https://github.com/vyahello/vyahello.github.io">Source on GitHub</a></p>
+          </div>
+        </div>
+        <p class="footer-mark" aria-hidden="true">vyahello.pro</p>
+        <p class="footer-legal">© <span data-year>2026</span> Volodymyr Yahello · vyahello.pro</p>
+      </div>
     </footer>
 
-    <button class="to-top" id="to-top" type="button" aria-label="Back to top">
-      <i class="fa fa-chevron-up" aria-hidden="true"></i>
-    </button>
-
-    <!-- Import JS: Particles Theme -->
-    <script defer src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
-    <!-- Import JS: Main Script -->
-    <script defer src="./assets/js/main.js?v=3"></script>
+    <a class="to-top" id="to-top" href="#top" aria-label="Back to the top">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M12 5l-7 7 1.4 1.4L11 8.8V20h2V8.8l4.6 4.6L19 12z" fill="currentColor" /></svg>
+    </a>
   </body>
 </html>

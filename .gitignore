@@ -11,3 +11,6 @@ venv
 .DS_Store
 .cache/
 
+
+# Design tooling scratch output
+.taste-skill/
