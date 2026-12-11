@@ -1,6 +1,14 @@
 Versions
 ========
 
+1.2.4
+=========
+
+_Release date: 11.12.2026_
+
+- tpwrctl shows its real `status` output as a terminal screenshot instead
+  of the router photo, to match qn85ctl
+
 1.2.3
 =========
 
