@@ -1,29 +1,6 @@
 Versions
 ========
 
-1.2.0
-=========
-
-_Release date: 11.12.2026_
-
-- Redesign: type-led layout in self-hosted Archivo (condensed capitals for
-  display), near-black ground with one green accent, a green field for the
-  live linter and a paper field for contact; the name fills the first screen
-- CyberAlertX brought up to date with the live product: the "Cyber threat
-  briefing" edition, how it works (evidence apart from severity, AI drafts
-  checked against sources, production-grade releases), a strip of its
-  server-drawn story illustrations and a phone screen recording
-- New: the two iPhone apps, Penni and Perlyna, with App Store links
-- New: a live demo of the flake8-debug and flake8-cls-attr-order rules
-  (type Python, see the real error codes); open-source tools now show each
-  tool's real output instead of logo art
-- New: a shelf of public repositories by kind (security, testing, Python,
-  apps and bots); "How I can help" and the about section rewritten
-- Robustness: no third-party requests (font self-hosted; particles.js,
-  devicon and Font Awesome removed), Content-Security-Policy with a hashed
-  inline script, every section readable without JavaScript, reduced-motion
-  and Save-Data respected, print stylesheet, new share image
-
 1.1.0
 =========
 
