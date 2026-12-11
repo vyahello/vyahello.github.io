@@ -723,30 +723,16 @@ main:focus,
     object-fit: contain;
 }
 
-/* The screenshot crops from its top-left corner when the frame is taller */
+/* The featured pictures fill their frame; a screenshot keeps its top-left */
 .is-feature .project-card-image img {
     object-fit: cover;
+}
+
+.is-feature .project-card-image.is-top img {
     object-position: left top;
 }
 
-/* Cards without a picture open with the command you would type */
-.project-card-term {
-    overflow: hidden;
-    padding: 14px 22px;
-    font-family: var(--font-mono);
-    font-size: 0.98rem;
-    color: var(--accent-soft);
-    white-space: nowrap;
-    text-overflow: ellipsis;
-    background: #050805;
-    border-bottom: 1px solid var(--line-faint);
-}
-
-.project-card-term span {
-    color: var(--muted);
-}
-
-.projects-tools + .projects-oss {
+.projects-grid + .projects-grid {
     margin-top: clamp(20px, 2.2vw, 28px);
 }
 
@@ -873,60 +859,6 @@ main:focus,
     font-size: 0.98rem;
 }
 
-.side-projects {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 16px;
-}
-
-.side-card {
-    padding: 16px 20px 8px;
-    background: var(--bg-card);
-    border: 1px dashed var(--line-faint);
-    border-radius: 8px;
-}
-
-.side-card h4 {
-    font-family: var(--font-mono);
-    font-weight: 400;
-    font-size: 1.02rem;
-}
-
-.side-card h4::before {
-    content: '> ';
-    color: var(--prefix);
-}
-
-.side-card p {
-    margin-top: 6px;
-    color: var(--text-soft);
-    font-size: 0.97rem;
-    line-height: 1.6;
-}
-
-.side-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0 22px;
-}
-
-.side-links a {
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
-    min-height: 44px;
-    color: var(--text);
-    font-family: var(--font-mono);
-    font-size: 0.86rem;
-    letter-spacing: 0.5px;
-    text-decoration: underline dotted;
-    text-underline-offset: 4px;
-}
-
-.side-links .i {
-    font-size: 0.85em;
-}
-
 /* ═══════════════════════════════════
    Contact
 ═══════════════════════════════════ */
@@ -971,8 +903,7 @@ main:focus,
    Wider layouts — tablets and desktops
 ═══════════════════════════════════ */
 @media (min-width: 640px) {
-    .projects-grid,
-    .side-projects {
+    .projects-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
@@ -1006,6 +937,15 @@ main:focus,
     .is-feature .project-card-body p {
         flex: 0 1 auto;
     }
+
+    .is-flip {
+        flex-direction: row-reverse;
+    }
+
+    .is-flip .project-card-image {
+        border-right: 0;
+        border-left: 1px solid var(--line-faint);
+    }
 }
 
 @media (min-width: 760px) {
@@ -1025,11 +965,20 @@ main:focus,
     }
 }
 
-/* Two columns: the first tool runs the full width so the five tools
-   leave no lone card */
+/* Two columns: the first card of the five tools and of the three bots
+   runs the full width, so no group leaves a lone card */
 @media (min-width: 640px) and (max-width: 1149.98px) {
-    .projects-oss > .project-card:first-child {
+    .projects-oss > .project-card:first-child,
+    .projects-trio > .project-card:first-child {
         grid-column: 1 / -1;
+    }
+
+    .projects-trio > .project-card:first-child .project-card-image {
+        aspect-ratio: 3 / 1;
+    }
+
+    .projects-trio > .project-card:first-child .project-card-body p {
+        max-width: 68ch;
     }
 
     .projects-oss > .project-card:first-child .project-card-image {
@@ -1041,8 +990,13 @@ main:focus,
     }
 }
 
-/* Three columns: the five tools sit three then two, the last two wider */
+/* Three columns: the bots sit three across; the five tools sit three
+   then two, the last two wider */
 @media (min-width: 1150px) {
+    .projects-trio {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
     .projects-oss {
         grid-template-columns: repeat(6, minmax(0, 1fr));
     }
@@ -1224,15 +1178,6 @@ main:focus,
     .js .project-card.is-in:hover,
     html:not(.js) .project-card:hover {
         transform: translateY(-4px);
-    }
-
-    .side-card:hover {
-        border-color: var(--line-strong);
-    }
-
-    .side-links a:hover {
-        color: var(--accent);
-        text-decoration: underline;
     }
 
     .project-card:hover .project-card-image {

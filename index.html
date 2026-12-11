@@ -34,7 +34,7 @@
     <!-- Fonts and styles: all self-hosted, no third-party requests -->
     <link rel="preload" href="./assets/fonts/share-tech-mono-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="./assets/fonts/nunito-sans-var-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="./assets/css/main.css?v=7" />
+    <link rel="stylesheet" href="./assets/css/main.css?v=8" />
     <script>document.documentElement.classList.add('js')</script>
     <script defer src="./assets/js/main.js?v=5"></script>
 
@@ -229,13 +229,13 @@
       <section id="projects" class="wrap" aria-labelledby="projects-title">
         <div class="section-head">
           <h2 id="projects-title" class="title-lg">Pet projects</h2>
-          <p>Cybersecurity and Python automation tools I build and share on GitHub.</p>
+          <p>Cybersecurity tools, Python automation and Telegram bots, made with love for open source and programming.</p>
         </div>
 
         <h3 class="group-title" id="security-title"><span aria-hidden="true">~/</span>cybersecurity</h3>
         <ul class="projects-grid projects-security" aria-labelledby="security-title">
           <li class="project-card is-feature reveal">
-            <div class="project-card-image">
+            <div class="project-card-image is-top">
               <img src="./assets/img/cyberalertx.webp" alt="CyberAlertX homepage: the cyber threat briefing for 10 December 2026, with the week's briefs by severity and the lead story" width="1200" height="600" loading="lazy" decoding="async" />
             </div>
             <div class="project-card-body">
@@ -255,12 +255,34 @@
               </div>
             </div>
           </li>
+
+          <li class="project-card is-feature is-flip reveal">
+            <div class="project-card-image">
+              <img src="./assets/img/findpic.webp" alt="findpic logo: a camera aperture and the words "photo metadata, in plain English"" width="1200" height="600" loading="lazy" decoding="async" />
+            </div>
+            <div class="project-card-body">
+              <h4>findpic: what your photos give away</h4>
+              <p>
+                Point it at a photo and get a straight answer: what took it, when and where, whether it is
+                an untouched original, and what it reveals about you. It turns the cryptic tags exiftool
+                extracts into a page you can act on, in English and Ukrainian, as a CLI and a Telegram bot.
+              </p>
+              <ul class="project-tags" aria-label="Built with">
+                <li>Python</li><li>exiftool</li><li>Privacy</li><li>CLI</li><li>Telegram bot</li>
+              </ul>
+              <div class="project-actions">
+                <a class="project-link" href="https://github.com/vyahello/findpic" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true" focusable="false"><use href="./assets/img/icons.svg#i-github"></use></svg>View on GitHub</a>
+              </div>
+            </div>
+          </li>
         </ul>
 
         <h3 class="group-title" id="automation-title"><span aria-hidden="true">~/</span>python-automation</h3>
         <ul class="projects-grid projects-tools" aria-labelledby="automation-title">
           <li class="project-card reveal">
-            <div class="project-card-term" aria-hidden="true"><span>$</span> qn85ctl doctor</div>
+            <div class="project-card-image">
+              <img src="./assets/img/qn85ctl.webp" alt="Terminal output of qn85ctl doctor: a connected Samsung TV, ready for safe diagnostics" width="1200" height="600" loading="lazy" decoding="async" />
+            </div>
             <div class="project-card-body">
               <h4>qn85ctl: Samsung TV diagnostics</h4>
               <p>
@@ -278,7 +300,9 @@
           </li>
 
           <li class="project-card reveal">
-            <div class="project-card-term" aria-hidden="true"><span>$</span> tpwrctl audit</div>
+            <div class="project-card-image">
+              <img src="./assets/img/tpwrctl.webp" alt="A white TP-Link TL-WR850N router with two antennas" width="800" height="400" loading="lazy" decoding="async" />
+            </div>
             <div class="project-card-body">
               <h4>tpwrctl: router from the command line</h4>
               <p>
@@ -296,7 +320,6 @@
             </div>
           </li>
         </ul>
-
         <ul class="projects-grid projects-oss" aria-labelledby="automation-title">
           <li class="project-card reveal">
             <div class="project-card-image">
@@ -407,30 +430,118 @@
           </li>
         </ul>
 
-        <p class="more-link">
-          <a href="https://github.com/vyahello?tab=repositories" target="_blank" rel="noopener noreferrer">More on GitHub <svg class="i" aria-hidden="true" focusable="false"><use href="./assets/img/icons.svg#i-external-link"></use></svg></a>
-        </p>
-
-        <h3 class="group-title" id="side-title"><span aria-hidden="true">~/</span>side-projects</h3>
-        <p class="group-note">iPhone apps I made out of curiosity, outside my main fields.</p>
-        <ul class="side-projects" aria-labelledby="side-title">
-          <li class="side-card reveal">
-            <h4>Penni</h4>
-            <p>An offline expense tracker: three currencies, budgets and monthly statistics.</p>
-            <div class="side-links">
-              <a href="https://apps.apple.com/app/penni-private/id6770939734" target="_blank" rel="noopener noreferrer">App Store <svg class="i" aria-hidden="true" focusable="false"><use href="./assets/img/icons.svg#i-external-link"></use></svg></a>
-              <a href="./penni/">Website</a>
+        <h3 class="group-title" id="bots-title"><span aria-hidden="true">~/</span>telegram-bots</h3>
+        <ul class="projects-grid projects-trio" aria-labelledby="bots-title">
+          <li class="project-card reveal">
+            <div class="project-card-image">
+              <img src="./assets/img/dbaylo.webp" alt="Dbaylo avatar: a smiling man in a green hoodie among health readings for pulse, sleep and hydration" width="1000" height="500" loading="lazy" decoding="async" />
+            </div>
+            <div class="project-card-body">
+              <h4>Dbaylo: health companion bot</h4>
+              <p>
+                A personal health and wellness companion on Telegram. It reads lab results from a photo or
+                PDF, tracks every indicator over time and helps build habits with a gentle daily check-in.
+                Deterministic safety rails decide every referral to a doctor; the AI never does.
+              </p>
+              <ul class="project-tags" aria-label="Built with">
+                <li>Python</li><li>aiogram</li><li>FastAPI</li><li>AI</li><li>pytest</li>
+              </ul>
+              <div class="project-actions">
+                <a class="project-link" href="https://github.com/vyahello/dbaylo" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true" focusable="false"><use href="./assets/img/icons.svg#i-github"></use></svg>View on GitHub</a>
+              </div>
             </div>
           </li>
-          <li class="side-card reveal">
-            <h4>Perlyna</h4>
-            <p>An offline wedding planner: countdown, tasks, budget and guest list.</p>
-            <div class="side-links">
-              <a href="https://apps.apple.com/app/id6777223455" target="_blank" rel="noopener noreferrer">App Store <svg class="i" aria-hidden="true" focusable="false"><use href="./assets/img/icons.svg#i-external-link"></use></svg></a>
-              <a href="./perlyna/">Website</a>
+
+          <li class="project-card reveal">
+            <div class="project-card-image">
+              <img src="./assets/img/dvoretskyi.webp" alt="Dvoretskyi avatar: a butler in a bowler hat with utility bills, payment reminders and a water meter" width="1000" height="500" loading="lazy" decoding="async" />
+            </div>
+            <div class="project-card-body">
+              <h4>Dvoretskyi: utility-bill butler</h4>
+              <p>
+                A Telegram butler for household bills with a dry, deadpan voice. It logs every utility
+                payment from the bank webhook, reads meters from a photo, reminds you before deadlines
+                and draws spending charts. An LLM picks the action; plain Python does the work, so it
+                never invents your balance.
+              </p>
+              <ul class="project-tags" aria-label="Built with">
+                <li>Python</li><li>aiogram</li><li>FastAPI</li><li>OCR</li><li>LLM</li>
+              </ul>
+              <div class="project-actions">
+                <a class="project-link" href="https://github.com/vyahello/dvoretskyi" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true" focusable="false"><use href="./assets/img/icons.svg#i-github"></use></svg>View on GitHub</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="project-card reveal">
+            <div class="project-card-image">
+              <img src="./assets/img/hoba.webp" alt="Hoba! banner: the word Hoba! in yellow on purple, with the line "Spin. Hoba! — done."" width="720" height="360" loading="lazy" decoding="async" />
+            </div>
+            <div class="project-card-body">
+              <h4>Hoba! A party game wheel</h4>
+              <p>
+                A Telegram Mini App party game: tap the wheel, it spins, it stops, and the argument is over.
+                Multiplayer rooms spin in sync on every phone, with five game modes, a library of saved
+                wheels and full English and Ukrainian.
+              </p>
+              <ul class="project-tags" aria-label="Built with">
+                <li>Python</li><li>FastAPI</li><li>Socket.IO</li><li>React</li><li>TypeScript</li>
+              </ul>
+              <div class="project-actions">
+                <a class="project-link" href="https://t.me/hobagame_bot" target="_blank" rel="noopener noreferrer">Play on Telegram <svg class="i" aria-hidden="true" focusable="false"><use href="./assets/img/icons.svg#i-external-link"></use></svg></a>
+                <a class="project-source" href="https://github.com/vyahello/hoba" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true" focusable="false"><use href="./assets/img/icons.svg#i-github"></use></svg>Source</a>
+              </div>
             </div>
           </li>
         </ul>
+
+        <h3 class="group-title" id="side-title"><span aria-hidden="true">~/</span>side-projects</h3>
+        <p class="group-note">iPhone apps I made for fun and out of curiosity.</p>
+        <ul class="projects-grid projects-side" aria-labelledby="side-title">
+          <li class="project-card reveal">
+            <div class="project-card-image">
+              <img src="./assets/img/penni.webp" alt="Two Penni screens: this month's spending in dollars with recent expenses, and monthly statistics by category" width="1200" height="600" loading="lazy" decoding="async" />
+            </div>
+            <div class="project-card-body">
+              <h4>Penni: private expense tracker</h4>
+              <p>
+                An iPhone expense tracker in three currencies, with budgets and monthly statistics.
+                Everything stays on your iPhone: no cloud, no accounts, no tracking.
+              </p>
+              <ul class="project-tags" aria-label="Built with">
+                <li>iOS</li><li>Offline</li><li>Privacy-first</li>
+              </ul>
+              <div class="project-actions">
+                <a class="project-link" href="https://apps.apple.com/app/penni-private/id6770939734" target="_blank" rel="noopener noreferrer">App Store <svg class="i" aria-hidden="true" focusable="false"><use href="./assets/img/icons.svg#i-external-link"></use></svg></a>
+                <a class="project-source" href="./penni/">Website</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="project-card reveal">
+            <div class="project-card-image">
+              <img src="./assets/img/perlyna.webp" alt="Two Perlyna screens: the countdown to the wedding day, and the budget by category" width="1200" height="600" loading="lazy" decoding="async" />
+            </div>
+            <div class="project-card-body">
+              <h4>Perlyna: calm wedding planner</h4>
+              <p>
+                A calm, private wedding companion for iPhone: count down to the day, plan every task,
+                and track the budget and the guest list. Fully offline.
+              </p>
+              <ul class="project-tags" aria-label="Built with">
+                <li>iOS</li><li>Offline</li><li>Privacy-first</li>
+              </ul>
+              <div class="project-actions">
+                <a class="project-link" href="https://apps.apple.com/app/id6777223455" target="_blank" rel="noopener noreferrer">App Store <svg class="i" aria-hidden="true" focusable="false"><use href="./assets/img/icons.svg#i-external-link"></use></svg></a>
+                <a class="project-source" href="./perlyna/">Website</a>
+              </div>
+            </div>
+          </li>
+        </ul>
+
+        <p class="more-link">
+          <a href="https://github.com/vyahello?tab=repositories" target="_blank" rel="noopener noreferrer">More on GitHub <svg class="i" aria-hidden="true" focusable="false"><use href="./assets/img/icons.svg#i-external-link"></use></svg></a>
+        </p>
       </section>
 
       <!-- Contact -->

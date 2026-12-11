@@ -1,6 +1,18 @@
 Versions
 ========
 
+1.2.2
+=========
+
+_Release date: 11.12.2026_
+
+- New projects: findpic (photo metadata and privacy, under ~/cybersecurity)
+  and a ~/telegram-bots group with Dbaylo, Dvoretskyi and Hoba!
+- Every project now has a picture, taken from its own repository; qn85ctl
+  shows its real `doctor` output as a terminal screenshot
+- Penni and Perlyna are full cards again, with their screenshots, under
+  ~/side-projects
+
 1.2.1
 =========
 
