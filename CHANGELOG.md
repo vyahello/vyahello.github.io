@@ -1,6 +1,14 @@
 Versions
 ========
 
+1.2.3
+=========
+
+_Release date: 11.12.2026_
+
+- About: dropped the "My work today is..." line; the paragraph now opens
+  with what I build in Python automation and do in cybersecurity
+
 1.2.2
 =========
 
