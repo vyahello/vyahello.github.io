@@ -487,31 +487,9 @@ main:focus,
     box-shadow: 0 0 28px rgba(0, 255, 65, 0.2);
 }
 
-.facts {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 8px;
-    margin: 0 auto 26px;
-}
-
-.facts li {
-    padding: 5px 11px;
-    font-family: var(--font-mono);
-    font-size: 0.88rem;
-    color: var(--text);
-    background: rgba(0, 255, 65, 0.04);
-    border: 1px solid var(--line-faint);
-    border-radius: 4px;
-}
-
-.facts-key {
-    color: var(--muted);
-}
-
 .about-text {
     max-width: 66ch;
-    margin: 0 auto;
+    margin: 26px auto 0;
     text-align: left;
 }
 
@@ -735,11 +713,7 @@ main:focus,
     transition: filter 0.3s ease;
 }
 
-.projects-products .project-card-image {
-    background: #0a0f0a;
-}
-
-.projects-products .project-card:first-child .project-card-image {
+.is-feature .project-card-image {
     background: #0c1015;
 }
 
@@ -749,14 +723,31 @@ main:focus,
     object-fit: contain;
 }
 
-/* Screens crop from the top when a frame is wider than the picture */
-.projects-products .project-card-image img {
+/* The screenshot crops from its top-left corner when the frame is taller */
+.is-feature .project-card-image img {
     object-fit: cover;
-    object-position: top;
+    object-position: left top;
 }
 
-.projects-products .project-card:first-child .project-card-image img {
-    object-position: left top;
+/* Cards without a picture open with the command you would type */
+.project-card-term {
+    overflow: hidden;
+    padding: 14px 22px;
+    font-family: var(--font-mono);
+    font-size: 0.98rem;
+    color: var(--accent-soft);
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    background: #050805;
+    border-bottom: 1px solid var(--line-faint);
+}
+
+.project-card-term span {
+    color: var(--muted);
+}
+
+.projects-tools + .projects-oss {
+    margin-top: clamp(20px, 2.2vw, 28px);
 }
 
 .project-card-body {
@@ -876,6 +867,66 @@ main:focus,
     font-size: 0.85em;
 }
 
+.group-note {
+    margin: -6px 0 16px;
+    color: var(--muted);
+    font-size: 0.98rem;
+}
+
+.side-projects {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+}
+
+.side-card {
+    padding: 16px 20px 8px;
+    background: var(--bg-card);
+    border: 1px dashed var(--line-faint);
+    border-radius: 8px;
+}
+
+.side-card h4 {
+    font-family: var(--font-mono);
+    font-weight: 400;
+    font-size: 1.02rem;
+}
+
+.side-card h4::before {
+    content: '> ';
+    color: var(--prefix);
+}
+
+.side-card p {
+    margin-top: 6px;
+    color: var(--text-soft);
+    font-size: 0.97rem;
+    line-height: 1.6;
+}
+
+.side-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 22px;
+}
+
+.side-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    min-height: 44px;
+    color: var(--text);
+    font-family: var(--font-mono);
+    font-size: 0.86rem;
+    letter-spacing: 0.5px;
+    text-decoration: underline dotted;
+    text-underline-offset: 4px;
+}
+
+.side-links .i {
+    font-size: 0.85em;
+}
+
 /* ═══════════════════════════════════
    Contact
 ═══════════════════════════════════ */
@@ -920,8 +971,40 @@ main:focus,
    Wider layouts — tablets and desktops
 ═══════════════════════════════════ */
 @media (min-width: 640px) {
-    .projects-grid {
+    .projects-grid,
+    .side-projects {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .projects-grid > .is-feature {
+        grid-column: 1 / -1;
+    }
+}
+
+/* The featured project: screenshot beside the text once both fit */
+@media (min-width: 900px) {
+    .is-feature {
+        flex-direction: row;
+    }
+
+    .is-feature .project-card-image {
+        width: 52%;
+        aspect-ratio: auto;
+        min-height: 320px;
+        border-right: 1px solid var(--line-faint);
+    }
+
+    .is-feature .project-card-body {
+        justify-content: center;
+        padding: clamp(22px, 3vw, 36px);
+    }
+
+    .is-feature .project-card-body h4 {
+        font-size: 1.3rem;
+    }
+
+    .is-feature .project-card-body p {
+        flex: 0 1 auto;
     }
 }
 
@@ -942,20 +1025,11 @@ main:focus,
     }
 }
 
-/* Two columns: the first card of each group runs the full width, picture
-   beside the text, so neither group leaves a lone card */
+/* Two columns: the first tool runs the full width so the five tools
+   leave no lone card */
 @media (min-width: 640px) and (max-width: 1149.98px) {
-    .projects-grid > .project-card:first-child {
+    .projects-oss > .project-card:first-child {
         grid-column: 1 / -1;
-    }
-
-    .projects-products > .project-card:first-child {
-        flex-direction: row;
-    }
-
-    .projects-products > .project-card:first-child .project-card-image {
-        width: 50%;
-        aspect-ratio: auto;
     }
 
     .projects-oss > .project-card:first-child .project-card-image {
@@ -967,13 +1041,8 @@ main:focus,
     }
 }
 
-/* Three columns: products sit three across; the five tools sit three
-   then two, the last two wider */
+/* Three columns: the five tools sit three then two, the last two wider */
 @media (min-width: 1150px) {
-    .projects-products {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-
     .projects-oss {
         grid-template-columns: repeat(6, minmax(0, 1fr));
     }
@@ -1155,6 +1224,15 @@ main:focus,
     .js .project-card.is-in:hover,
     html:not(.js) .project-card:hover {
         transform: translateY(-4px);
+    }
+
+    .side-card:hover {
+        border-color: var(--line-strong);
+    }
+
+    .side-links a:hover {
+        color: var(--accent);
+        text-decoration: underline;
     }
 
     .project-card:hover .project-card-image {

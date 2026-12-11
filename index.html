@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo='; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
-    <meta name="description" content="Portfolio of Volodymyr Yahello — Python SDET &amp; Automation Engineer (7 yrs) turned Cybersecurity Engineer (2 yrs). Test automation, ethical hacking, penetration testing, and the products I build." />
+    <meta name="description" content="Portfolio of Volodymyr Yahello — Python SDET &amp; Automation Engineer (7 yrs) turned Cybersecurity Engineer (2 yrs). Test automation, ethical hacking, penetration testing, and the open-source tools I build." />
     <meta name="author" content="Volodymyr Yahello" />
     <meta name="theme-color" content="#020c02" />
     <meta name="color-scheme" content="dark" />
@@ -34,7 +34,7 @@
     <!-- Fonts and styles: all self-hosted, no third-party requests -->
     <link rel="preload" href="./assets/fonts/share-tech-mono-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="./assets/fonts/nunito-sans-var-latin.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="./assets/css/main.css?v=6" />
+    <link rel="stylesheet" href="./assets/css/main.css?v=7" />
     <script>document.documentElement.classList.add('js')</script>
     <script defer src="./assets/js/main.js?v=5"></script>
 
@@ -132,12 +132,6 @@
             decoding="async"
           />
           <h2 id="about-title" class="title-lg">About me</h2>
-          <ul class="facts" aria-label="Quick facts">
-            <li><span class="facts-key">location:</span> Ukraine</li>
-            <li><span class="facts-key">experience:</span> 9+ years</li>
-            <li><span class="facts-key">focus:</span> Python test automation</li>
-            <li><span class="facts-key">now:</span> cybersecurity</li>
-          </ul>
           <div class="about-text">
             <p>
               Hey there 👋 I am a passionate Python/SDET/QA engineer from Ukraine 🇺🇦 with over
@@ -145,9 +139,9 @@
               and the last 2 years as a Cybersecurity Engineer.
             </p>
             <p>
-              I help teams design reliable test automation ecosystems, improve release confidence
-              and ship quality faster. Alongside my core automation work, I do ethical hacking and
-              penetration testing.
+              My work today is <strong>Python automation</strong> and <strong>cybersecurity</strong>.
+              I build test automation that teams can rely on to release with confidence, and I test
+              how secure systems really are through ethical hacking and penetration testing.
             </p>
             <p>
               I enjoy solving complex problems across Python, Linux, Windows security policies,
@@ -235,12 +229,12 @@
       <section id="projects" class="wrap" aria-labelledby="projects-title">
         <div class="section-head">
           <h2 id="projects-title" class="title-lg">Pet projects</h2>
-          <p>Things I build and run in my own time: a live security product, two iPhone apps and open-source Python tools.</p>
+          <p>Cybersecurity and Python automation tools I build and share on GitHub.</p>
         </div>
 
-        <h3 class="group-title" id="products-title"><span aria-hidden="true">~/</span>products</h3>
-        <ul class="projects-grid projects-products" aria-labelledby="products-title">
-          <li class="project-card reveal">
+        <h3 class="group-title" id="security-title"><span aria-hidden="true">~/</span>cybersecurity</h3>
+        <ul class="projects-grid projects-security" aria-labelledby="security-title">
+          <li class="project-card is-feature reveal">
             <div class="project-card-image">
               <img src="./assets/img/cyberalertx.webp" alt="CyberAlertX homepage: the cyber threat briefing for 10 December 2026, with the week's briefs by severity and the lead story" width="1200" height="600" loading="lazy" decoding="async" />
             </div>
@@ -261,50 +255,49 @@
               </div>
             </div>
           </li>
+        </ul>
 
+        <h3 class="group-title" id="automation-title"><span aria-hidden="true">~/</span>python-automation</h3>
+        <ul class="projects-grid projects-tools" aria-labelledby="automation-title">
           <li class="project-card reveal">
-            <div class="project-card-image">
-              <img src="./assets/img/penni.webp" alt="Two Penni screens: this month's spending in dollars with recent expenses, and monthly statistics by category" width="1200" height="600" loading="lazy" decoding="async" />
-            </div>
+            <div class="project-card-term" aria-hidden="true"><span>$</span> qn85ctl doctor</div>
             <div class="project-card-body">
-              <h4>Penni: private expense tracker</h4>
+              <h4>qn85ctl: Samsung TV diagnostics</h4>
               <p>
-                An iPhone expense tracker in three currencies, with budgets and monthly statistics.
-                Everything stays on your iPhone: no cloud, no accounts, no tracking.
+                Diagnostics, benchmarks and safe tuning for Samsung Tizen TVs over Samsung's developer
+                bridge (SDB). Unattended end-to-end tests time the Home screen and app launches, then
+                compare before and after. Read-only by default; it never roots the TV.
               </p>
               <ul class="project-tags" aria-label="Built with">
-                <li>iOS</li><li>Offline</li><li>Privacy-first</li>
+                <li>Python</li><li>CLI</li><li>E2E tests</li><li>pytest</li>
               </ul>
               <div class="project-actions">
-                <a class="project-link" href="https://apps.apple.com/app/penni-private/id6770939734" target="_blank" rel="noopener noreferrer">App Store <svg class="i" aria-hidden="true" focusable="false"><use href="./assets/img/icons.svg#i-external-link"></use></svg></a>
-                <a class="project-source" href="./penni/">Website</a>
+                <a class="project-link" href="https://github.com/vyahello/qn85ctl" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true" focusable="false"><use href="./assets/img/icons.svg#i-github"></use></svg>View on GitHub</a>
               </div>
             </div>
           </li>
 
           <li class="project-card reveal">
-            <div class="project-card-image">
-              <img src="./assets/img/perlyna.webp" alt="Two Perlyna screens: the countdown to the wedding day, and the budget by category" width="1200" height="600" loading="lazy" decoding="async" />
-            </div>
+            <div class="project-card-term" aria-hidden="true"><span>$</span> tpwrctl audit</div>
             <div class="project-card-body">
-              <h4>Perlyna: calm wedding planner</h4>
+              <h4>tpwrctl: router from the command line</h4>
               <p>
-                A calm, private wedding companion for iPhone: count down to the day, plan every task,
-                and track the budget and the guest list. Fully offline.
+                A remote control for the TP-Link TL-WR850N, a router with no SSH. It speaks the web
+                interface's undocumented protocol and turns it into scriptable commands: status,
+                connected devices, Wi-Fi settings, blocking unknown devices and a security audit of
+                open ports and settings.
               </p>
               <ul class="project-tags" aria-label="Built with">
-                <li>iOS</li><li>Offline</li><li>Privacy-first</li>
+                <li>Python</li><li>CLI</li><li>Networking</li><li>Security audit</li>
               </ul>
               <div class="project-actions">
-                <a class="project-link" href="https://apps.apple.com/app/id6777223455" target="_blank" rel="noopener noreferrer">App Store <svg class="i" aria-hidden="true" focusable="false"><use href="./assets/img/icons.svg#i-external-link"></use></svg></a>
-                <a class="project-source" href="./perlyna/">Website</a>
+                <a class="project-link" href="https://github.com/vyahello/tpwrctl" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true" focusable="false"><use href="./assets/img/icons.svg#i-github"></use></svg>View on GitHub</a>
               </div>
             </div>
           </li>
         </ul>
 
-        <h3 class="group-title" id="oss-title"><span aria-hidden="true">~/</span>open-source</h3>
-        <ul class="projects-grid projects-oss" aria-labelledby="oss-title">
+        <ul class="projects-grid projects-oss" aria-labelledby="automation-title">
           <li class="project-card reveal">
             <div class="project-card-image">
               <img src="./assets/img/debug.webp" alt="flake8-debug logo: a bug under a magnifying glass" width="1000" height="500" loading="lazy" decoding="async" />
@@ -417,13 +410,34 @@
         <p class="more-link">
           <a href="https://github.com/vyahello?tab=repositories" target="_blank" rel="noopener noreferrer">More on GitHub <svg class="i" aria-hidden="true" focusable="false"><use href="./assets/img/icons.svg#i-external-link"></use></svg></a>
         </p>
+
+        <h3 class="group-title" id="side-title"><span aria-hidden="true">~/</span>side-projects</h3>
+        <p class="group-note">iPhone apps I made out of curiosity, outside my main fields.</p>
+        <ul class="side-projects" aria-labelledby="side-title">
+          <li class="side-card reveal">
+            <h4>Penni</h4>
+            <p>An offline expense tracker: three currencies, budgets and monthly statistics.</p>
+            <div class="side-links">
+              <a href="https://apps.apple.com/app/penni-private/id6770939734" target="_blank" rel="noopener noreferrer">App Store <svg class="i" aria-hidden="true" focusable="false"><use href="./assets/img/icons.svg#i-external-link"></use></svg></a>
+              <a href="./penni/">Website</a>
+            </div>
+          </li>
+          <li class="side-card reveal">
+            <h4>Perlyna</h4>
+            <p>An offline wedding planner: countdown, tasks, budget and guest list.</p>
+            <div class="side-links">
+              <a href="https://apps.apple.com/app/id6777223455" target="_blank" rel="noopener noreferrer">App Store <svg class="i" aria-hidden="true" focusable="false"><use href="./assets/img/icons.svg#i-external-link"></use></svg></a>
+              <a href="./perlyna/">Website</a>
+            </div>
+          </li>
+        </ul>
       </section>
 
       <!-- Contact -->
       <section id="contact" class="wrap" aria-labelledby="contact-title">
         <div class="section-card contact-card reveal">
           <h2 id="contact-title" class="title-lg">Let's work together</h2>
-          <p>Need reliable test automation, a calmer CI pipeline or a second look at your security? Write to me and tell me about your project.</p>
+          <p>Working on Python automation or cybersecurity? Send me a few lines about your project and let's talk.</p>
           <div class="contact-actions">
             <a class="project-link is-primary" href="mailto:vyahello@gmail.com">
               <svg class="i" aria-hidden="true" focusable="false"><use href="./assets/img/icons.svg#i-envelope"></use></svg>vyahello@gmail.com

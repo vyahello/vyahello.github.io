@@ -1,6 +1,18 @@
 Versions
 ========
 
+1.2.1
+=========
+
+_Release date: 11.12.2026_
+
+- About me: the quick-facts row is gone; the text now names the two fields,
+  Python automation and cybersecurity
+- Pet projects regrouped by field: ~/cybersecurity (CyberAlertX, shown
+  large) and ~/python-automation (new: qn85ctl and tpwrctl, plus the five
+  Python tools); Penni and Perlyna move to a small ~/side-projects list
+- New wording for the projects intro and the contact section
+
 1.2.0
 =========
 
