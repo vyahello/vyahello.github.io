@@ -1,6 +1,26 @@
 Versions
 ========
 
+1.2.0
+=========
+
+_Release date: 11.12.2026_
+
+- Same terminal look and particle background, made sturdier: fonts, icons
+  and the particle animation are now self-hosted (no Google Fonts, jsDelivr,
+  devicon or Font Awesome requests), with a Content-Security-Policy
+- Particle "smoke" rewritten without particles.js: same shapes, density,
+  links and speed; pauses off screen and in background tabs, holds a still
+  frame for reduced motion and Save-Data
+- Easier reading: larger, brighter body text, two-column highlights and
+  services, measured line lengths, no one-word last lines
+- Pet projects grouped into products and open-source, each with tags, a
+  clear action and a source link; CyberAlertX copy and screenshot brought
+  up to date; Penni and Perlyna iPhone apps added; project images no
+  longer cropped
+- New contact section (email, copy email, résumé); X replaces the Twitter
+  bird; hero fits short landscape screens; print stylesheet
+
 1.1.0
 =========
 
